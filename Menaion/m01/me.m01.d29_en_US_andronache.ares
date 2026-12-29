@@ -4,8 +4,8 @@ meMA.C1.acrostic.title = "Canon for the Saint."
 meMA.C1.acrostic.notice1 = ""
 meMA.C1.acrostic.text = ""
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode1C11.ode = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.ode
+meMA.Ode1C11.mode = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.mode
 meMA.Ode1C11.greekmelody = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C11.melody = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C11.incipit = "You directed your life towards…"
@@ -35,8 +35,8 @@ meMA.Ode1C1T.melody = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.notmet
 meMA.Ode1C1T.incipit = "Most pure one, you gave…"
 meMA.Ode1C1T.text = "Most pure one, you gave birth to one of the Trinity above divinity, who was seen in the flesh from you for us by the good will of the Begetter and with the cooperation of the all-holy Spirit, O bride of God."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3C11.ode = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3C11.mode = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3C11.greekmelody = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3C11.melody = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C11.incipit = "Heal my mind, aflame with…"
@@ -60,7 +60,7 @@ meMA.Ode3C1T.melody = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C1T.incipit = "Cleansed beforehand by the Spirit…"
 meMA.Ode3C1T.text = "Cleansed beforehand by the Spirit, Venerable Lady, you gave birth to the Logos of the Father for the good of rational nature."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode3
+meMA.Ode3Kathisma1.mode = he.a.m3_en_US_andronache.heAU.TheiasPisteos.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.greekname
 meMA.Ode3Kathisma1.melody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.notmetered
 meMA.Ode3Kathisma1.incipit = "Illumined by the Divine Spirit…"
@@ -71,8 +71,8 @@ meMA.Ode3KathismaSt.melody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.notmete
 meMA.Ode3KathismaSt.incipit = "When the pure ewe-lamb of…"
 meMA.Ode3KathismaSt.text = "When the pure ewe-lamb of the Logos and pure Virgin-mother, beheld you, whom she bore without travail, hanging on the Cross, as your mother she lamented and cried out: Woe, O my child! How you suffer wanting to deliver humanity from the disgrace of passions!"
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode4C11.ode = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.ode
+meMA.Ode4C11.mode = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.mode
 meMA.Ode4C11.greekmelody = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.greekname
 meMA.Ode4C11.melody = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C11.incipit = "He is called by and…"
@@ -102,8 +102,8 @@ meMA.Ode4C1T.melody = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.notmetere
 meMA.Ode4C1T.incipit = "He who created everything from…"
 meMA.Ode4C1T.text = "He who created everything from nothing by His divine power was born from you, O mother of God, brightly illumining the world with the rays of the Godhead and the brightness of the knowledge of God."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode5C11.ode = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.ode
+meMA.Ode5C11.mode = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.mode
 meMA.Ode5C11.greekmelody = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C11.melody = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C11.incipit = "Now beholding Christ face to…"
@@ -127,8 +127,8 @@ meMA.Ode5C1T.melody = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C1T.incipit = "The angel of the Lord…"
 meMA.Ode5C1T.text = "The angel of the Lord cried joyously to you from on high, O Theotokos, announcing your marvelous conception."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode6C11.ode = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C11.mode = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C11.greekmelody = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C11.melody = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C11.incipit = "You scattered the dogmas of…"
@@ -152,8 +152,8 @@ meMA.Ode6C1T.melody = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C1T.incipit = "The Bridegroom found you only…"
 meMA.Ode6C1T.text = "The Bridegroom found you only as a most pure lily in the midst of thorns and a flower in the deep valley, O mother of God, for the Logos comes forth from your womb."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode7C11.ode = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C11.mode = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C11.greekmelody = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.greekname
 meMA.Ode7C11.melody = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C11.incipit = "Being illumined by the divine…"
@@ -183,8 +183,8 @@ meMA.Ode7C1T.melody = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.notmete
 meMA.Ode7C1T.incipit = "Divine and hallowed habitation of…"
 meMA.Ode7C1T.text = "Divine and hallowed habitation of the Most High God, rejoice. For through you, O Theotokos, has the joy been bestowed on us who cry aloud to you, O Lady, blessed are you among women, all-blameless one."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode8C11.ode = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C11.mode = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C11.greekmelody = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C11.melody = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C11.incipit = "Standing upon the judgment seat…"
@@ -208,8 +208,8 @@ meMA.Ode8C1T.melody = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.notme
 meMA.Ode8C1T.incipit = "You did not fear the…"
 meMA.Ode8C1T.text = "You did not fear the fury and gaping mouths of the beasts, O divine Ignatios, for the power of the Most high who rose up from the Virgin, surrounded you with the armor of the Cross, as you cried out: All the works, bless the Lord."
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode9C11.ode = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.ode
+meMA.Ode9C11.mode = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.mode
 meMA.Ode9C11.greekmelody = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.greekname
 meMA.Ode9C11.melody = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.notmetered
 meMA.Ode9C11.incipit = "The most divine love holding…"

@@ -4,8 +4,8 @@ meMA.C1.acrostic.title = "Canon for the Hierarch."
 meMA.C1.acrostic.notice1 = ""
 meMA.C1.acrostic.text = ""
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_andronache.heHE.IKekommeni.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_andronache.heHE.IKekommeni.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_andronache.heHE.IKekommeni.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_andronache.heHE.IKekommeni.notmetered
 meMA.Ode1C11.incipit = "Having a mind illumined by…"
@@ -29,8 +29,8 @@ meMA.Ode1C1T.melody = he.h.m8_en_US_andronache.heHE.IKekommeni.notmetered
 meMA.Ode1C1T.incipit = "In order to join those…"
 meMA.Ode1C1T.text = "In order to join those below to those above, the only God of all emerged from an unwedded mother and was seen in a likeness of flesh, and having broken down the wall of enmity, He mediated peace and bestowed life and a divine ransom."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.notmetered
 meMA.Ode3C11.incipit = "Comely as a maiden bearing…"
@@ -54,20 +54,20 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.notmetered
 meMA.Ode3C1T.incipit = "All holy one, the Cause…"
 meMA.Ode3C1T.text = "All holy one, the Cause of all dwelt in you by His will and through His immeasurable compassion and wholly sanctified the entire nature of humanity, which had previously slid into transgression."
 
-meMA.Ode3H.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3Kathisma1.mode = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma1.incipit = "Having learned the knowledge of…"
 meMA.Ode3Kathisma1.text = "Having learned the knowledge of mercy, you were compassionate towards helping the poor in need, God-inspired John; for this reason, you became richer than all the saints, being rightly called by the name according to your practice. Therefore, as the one who greatly gave you mercy had mercy on you, godly minded one, and manifestly illumined you, all-famous hierarch, intercede with Christ God that forgiveness of offenses be granted to those who fervently celebrate your holy memory."
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3Kathisma2.mode = he.a.m8_en_US_andronache.heAU.ToProstachthen.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_andronache.heAU.ToProstachthen.greekname
 meMA.Ode3Kathisma2.melody = he.a.m8_en_US_andronache.heAU.ToProstachthen.notmetered
 meMA.Ode3Kathisma2.incipit = "Having illumined your mind with…"
@@ -78,8 +78,8 @@ meMA.Ode3KathismaT.melody = he.a.m8_en_US_andronache.heAU.ToProstachthen.notmete
 meMA.Ode3KathismaT.incipit = "By your steadfast and ceaseless…"
 meMA.Ode3KathismaT.text = "By your steadfast and ceaseless entreaties towards the Creator, Mother of God, save from all necessity and misfortune those who in faith honor your all holy Child and, as you have power and the boldness of a relative to propitiate Him, grant that we find loosing from the sins we have committed in this life."
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_andronache.heHE.EisakikoaKyrie.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_andronache.heHE.EisakikoaKyrie.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_andronache.heHE.EisakikoaKyrie.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_andronache.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C11.incipit = "Venerable one, you were seen…"
@@ -103,8 +103,8 @@ meMA.Ode4C1T.melody = he.h.m8_en_US_andronache.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C1T.incipit = "Heal the wounds of my…"
 meMA.Ode4C1T.text = "Heal the wounds of my heart, Maiden, and direct the movements of my soul to the will of God, O Virgin."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_andronache.heHE.TonEkNyktosAgnosias.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_andronache.heHE.TonEkNyktosAgnosias.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_andronache.heHE.TonEkNyktosAgnosias.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_andronache.heHE.TonEkNyktosAgnosias.notmetered
 meMA.Ode5C11.incipit = "Imitating the voluntary death of…"
@@ -128,8 +128,8 @@ meMA.Ode5C1T.melody = he.h.m8_en_US_andronache.heHE.TonEkNyktosAgnosias.notmeter
 meMA.Ode5C1T.incipit = "By your light illumine my…"
 meMA.Ode5C1T.text = "By your light illumine my soul, darkened by the love for the pleasures of life, pure and all-blameless one, who gave birth to Christ the light who looses the darkness of ignorance."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.notmetered
 meMA.Ode6C11.incipit = "Devoting yourself to entreaties and…"
@@ -153,14 +153,14 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.notmetered
 meMA.Ode6C1T.incipit = "The prophets who proclaimed God…"
 meMA.Ode6C1T.text = "The prophets who proclaimed God, understanding the depth of your mystery, O Virgin, prophetically foretold it, being illumined by God in spirit. Now, manifestly beholding the events, we, too, believe."
 
-meMA.Ode6H.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.ode
+meMA.Ode6H.mode = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.incipit
 meMA.Ode6H.text = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.text
 
-meMA.Kontakion2.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Kontakion2.mode = he.a.m2_en_US_andronache.heAU.TaAnoZiton.mode
 meMA.Kontakion2.greekmelody = he.a.m2_en_US_andronache.heAU.TaAnoZiton.greekname
 meMA.Kontakion2.melody = he.a.m2_en_US_andronache.heAU.TaAnoZiton.notmetered
 meMA.Kontakion2.incipit = "You dispersed your riches to…"
@@ -168,8 +168,8 @@ meMA.Kontakion2.text = "You dispersed your riches to the poor, and received the 
 
 meMA.Oikos2.text = "O John, in the night you saw mercy as a maiden beautifully adorned with olive shoots. Having stored in your soul this beauty of genuine love and the beautiful sympathy, she called you without deceit: if you have me as friend and co-dweller, I shall bring you before Christ the King. And you, being persuaded, did not fail to obtain your purpose, O namesake of mercifulness."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_andronache.heHE.PaidesEvraion.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_andronache.heHE.PaidesEvraion.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_andronache.heHE.PaidesEvraion.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_andronache.heHE.PaidesEvraion.notmetered
 meMA.Ode7C11.incipit = "You confirmed the words of…"
@@ -193,8 +193,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_andronache.heHE.PaidesEvraion.notmetered
 meMA.Ode7C1T.incipit = "You alone gave birth to…"
 meMA.Ode7C1T.text = "You alone gave birth to one of the Trinity, seen in two natures and one hypostasis, to whom we sing: Blessed are you, Lord our God."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_andronache.heHE.NikitaiTyrannou.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_andronache.heHE.NikitaiTyrannou.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_andronache.heHE.NikitaiTyrannou.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_andronache.heHE.NikitaiTyrannou.notmetered
 meMA.Ode8C11.incipit = "Christ showed you to be…"
@@ -218,15 +218,15 @@ meMA.Ode8C1T.melody = he.h.m8_en_US_andronache.heHE.NikitaiTyrannou.notmetered
 meMA.Ode8C1T.incipit = "You were shown to be…"
 meMA.Ode8C1T.text = "You were shown to be the dwelling of the living spring, all-holy one. Drinking from it, we, who are subject to death, inherit life, crying out: All the works of the Lord bless the Lord and exalt Him beyond measure unto all the ages."
 
-meMA.Ode8H.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_andronache.heHE.MousikonOrganon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_andronache.heHE.MousikonOrganon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_andronache.heHE.MousikonOrganon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_andronache.heHE.MousikonOrganon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_andronache.heHE.MousikonOrganon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_andronache.heHE.MousikonOrganon.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.notmetered
 meMA.Ode9C11.incipit = "Behold! You, the couple of…"

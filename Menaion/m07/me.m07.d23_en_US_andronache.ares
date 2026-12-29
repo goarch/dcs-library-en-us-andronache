@@ -4,8 +4,8 @@ meMA.C1.acrostic.title = "Canon for the Saint."
 meMA.C1.acrostic.notice1 = ""
 meMA.C1.acrostic.text = ""
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode1C11.ode = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.ode
+meMA.Ode1C11.mode = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.mode
 meMA.Ode1C11.greekmelody = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C11.melody = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C11.incipit = "The rays of the divine…"
@@ -35,8 +35,8 @@ meMA.Ode1C1T.melody = he.h.m4_en_US_andronache.heHE.ThalassisToErythraion.notmet
 meMA.Ode1C1T.incipit = "The begetter of death to…"
 meMA.Ode1C1T.text = "The begetter of death to mortals became corruption in paradise. The Son of God the Father, who was born of you, all spotless one, destroyed that with a sound, having given immortality to our race."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3C11.ode = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3C11.mode = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3C11.greekmelody = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3C11.melody = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C11.incipit = "You put together the choir…"
@@ -66,14 +66,14 @@ meMA.Ode3C1T.melody = he.h.m4_en_US_andronache.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C1T.incipit = "The middle wall of enmity…"
 meMA.Ode3C1T.text = "The middle wall of enmity was smashed, pure Lady, by your birth-giving beyond understanding, and we have been joined to the divine nature."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_andronache.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.notmetered
 meMA.Ode3Kathisma1.incipit = "Focas, while offering to Christ…"
 meMA.Ode3Kathisma1.text = "Focas, while offering to Christ a bloodless sacrifice you brought yourself as a sacrifice through your blood, God-inspired hierarch. Thus, being made to dwell in joy, Father, remember those who in faith celebrate the divine and conspicuous day of your struggle."
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode4C11.ode = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.ode
+meMA.Ode4C11.mode = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.mode
 meMA.Ode4C11.greekmelody = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.greekname
 meMA.Ode4C11.melody = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C11.incipit = "Focas, when the Church was…"
@@ -97,8 +97,8 @@ meMA.Ode4C1T.melody = he.h.m4_en_US_andronache.heHE.EparthentaSeIdousa.notmetere
 meMA.Ode4C1T.incipit = "How paradoxical and unutterable, O…"
 meMA.Ode4C1T.text = "How paradoxical and unutterable, O Theotokos, are the things of your new birth-giving; truly strange and paradoxical so that in them the reasoning and the mind are overcome, all spotless one."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode5C11.ode = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.ode
+meMA.Ode5C11.mode = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.mode
 meMA.Ode5C11.greekmelody = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C11.melody = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C11.incipit = "O Focas, you destroyed strongholds…"
@@ -122,8 +122,8 @@ meMA.Ode5C1T.melody = he.h.m4_en_US_andronache.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C1T.incipit = "Let heaven sprinkle joy and…"
 meMA.Ode5C1T.text = "Let heaven sprinkle joy and grace upon the earth, for now it sends gladness up to the heights: the only Mother of God."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode6C11.ode = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C11.mode = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C11.greekmelody = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C11.melody = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C11.incipit = "You lifted up your flock…"
@@ -147,8 +147,8 @@ meMA.Ode6C1T.melody = he.h.m4_en_US_andronache.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C1T.incipit = "You sprang up the fruit…"
 meMA.Ode6C1T.text = "You sprang up the fruit of undefiled union for the world, God-bearer, made known as the ambassador of eternal incorruption to those who honor you with faith and longing."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode7C11.ode = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C11.mode = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C11.greekmelody = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.greekname
 meMA.Ode7C11.melody = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C11.incipit = "Being nailed down by your…"
@@ -172,8 +172,8 @@ meMA.Ode7C1T.melody = he.h.m4_en_US_andronache.heHE.EnTiKaminoAvramiaioi.notmete
 meMA.Ode7C1T.incipit = "At your child-bearing, Birth-giver of…"
 meMA.Ode7C1T.text = "At your child-bearing, Birth-giver of God, the angels saw strange things: corrupted nature of those on earth returning towards the undefiled and uncorrupted heavenly dwelling and glory."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode8C11.ode = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C11.mode = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C11.greekmelody = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C11.melody = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C11.incipit = "Having the unquenchable fire of…"
@@ -203,8 +203,8 @@ meMA.Ode8C1T.melody = he.h.m4_en_US_andronache.heHE.CheirasEkpetasasDaniil.notme
 meMA.Ode8C1T.incipit = "The Son and Logos of…"
 meMA.Ode8C1T.text = "The Son and Logos of God, by nature unapproachable to all, dwelt in you, Pure one, and put on our nature since He is merciful, immaculate one. He was seen approachable in the flesh and dwelt with us. Because of this, with much fervor, I hymn and honor and praise you."
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode9C11.ode = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.ode
+meMA.Ode9C11.mode = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.mode
 meMA.Ode9C11.greekmelody = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.greekname
 meMA.Ode9C11.melody = he.h.m4_en_US_andronache.heHE.LithosAcheirotmitos.notmetered
 meMA.Ode9C11.incipit = "Having your light-bearing virtues and…"

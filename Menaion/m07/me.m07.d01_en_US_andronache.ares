@@ -4,8 +4,8 @@ meMA.C1.acrostic.title = "Canon for the Saints."
 meMA.C1.acrostic.notice1 = ""
 meMA.C1.acrostic.text = "."
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode1C11.ode = he.h.m6_en_US_andronache.heHE.OsEnIpeiroPezefsas.ode
+meMA.Ode1C11.mode = he.h.m6_en_US_andronache.heHE.OsEnIpeiroPezefsas.mode
 meMA.Ode1C11.greekmelody = he.h.m6_en_US_andronache.heHE.OsEnIpeiroPezefsas.greekname
 meMA.Ode1C11.melody = he.h.m6_en_US_andronache.heHE.OsEnIpeiroPezefsas.notmetered
 meMA.Ode1C11.incipit = "As you flash like lightning…"
@@ -29,8 +29,8 @@ meMA.Ode1C1T.melody = he.h.m6_en_US_andronache.heHE.OsEnIpeiroPezefsas.notmetere
 meMA.Ode1C1T.incipit = "Pure one you gave birth…"
 meMA.Ode1C1T.text = "Pure one you gave birth beyond the law of nature to the giver of the law, Jesus the redeemer. Entreat him that we be delivered from our many lawless deeds, O Theotokos."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode3C11.ode = he.h.m6_en_US_andronache.heHE.OukEstinAgios.ode
+meMA.Ode3C11.mode = he.h.m6_en_US_andronache.heHE.OukEstinAgios.mode
 meMA.Ode3C11.greekmelody = he.h.m6_en_US_andronache.heHE.OukEstinAgios.greekname
 meMA.Ode3C11.melody = he.h.m6_en_US_andronache.heHE.OukEstinAgios.notmetered
 meMA.Ode3C11.incipit = "The world praises your many…"
@@ -54,7 +54,7 @@ meMA.Ode3C1T.melody = he.h.m6_en_US_andronache.heHE.OukEstinAgios.notmetered
 meMA.Ode3C1T.incipit = "Pure holy Lady having given…"
 meMA.Ode3C1T.text = "Pure holy Lady having given a body by a word to the Word who is beyond holy, deliver me from senseless passions, as I piously hymn you with divine words."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3Kathisma1.mode = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma1.incipit = "Givers of healings and wonderworkers…"
@@ -65,8 +65,8 @@ meMA.Ode3KathismaT.melody = he.a.m8_en_US_andronache.heAU.TinSofianKaiLogon.notm
 meMA.Ode3KathismaT.incipit = "Having fallen because of tangled…"
 meMA.Ode3KathismaT.text = "Having fallen because of tangled temptations, from foes visible and invisible, I collapse from the tremors of my countless errors, but having you as protection and shelter, I run to your the harbor of your goodness. Therefore, all-holy one, entreat the one born from you without seed for all your servants who ceaselessly hymn you, earnestly interceding with him that remission of trespasses be granted to those who venerate your child in faith, spotless one."
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode4C11.ode = he.h.m6_en_US_andronache.heHE.ChristosMouDynamis.ode
+meMA.Ode4C11.mode = he.h.m6_en_US_andronache.heHE.ChristosMouDynamis.mode
 meMA.Ode4C11.greekmelody = he.h.m6_en_US_andronache.heHE.ChristosMouDynamis.greekname
 meMA.Ode4C11.melody = he.h.m6_en_US_andronache.heHE.ChristosMouDynamis.notmetered
 meMA.Ode4C11.incipit = "Let us honor in gladness…"
@@ -90,8 +90,8 @@ meMA.Ode4C1T.melody = he.h.m6_en_US_andronache.heHE.ChristosMouDynamis.notmetere
 meMA.Ode4C1T.incipit = "The Lord, having dwelt within…"
 meMA.Ode4C1T.text = "The Lord, having dwelt within you, pure one, the holy tabernacle, shows you to be a source of many healings and cleanser of passion, ever-virgin Theotokos."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode5C11.ode = he.h.m6_en_US_andronache.heHE.ToTheioFengeiSou.ode
+meMA.Ode5C11.mode = he.h.m6_en_US_andronache.heHE.ToTheioFengeiSou.mode
 meMA.Ode5C11.greekmelody = he.h.m6_en_US_andronache.heHE.ToTheioFengeiSou.greekname
 meMA.Ode5C11.melody = he.h.m6_en_US_andronache.heHE.ToTheioFengeiSou.notmetered
 meMA.Ode5C11.incipit = "The glorified ones drew to…"
@@ -115,8 +115,8 @@ meMA.Ode5C1T.melody = he.h.m6_en_US_andronache.heHE.ToTheioFengeiSou.notmetered
 meMA.Ode5C1T.incipit = "Deliver me, good Lady, from…"
 meMA.Ode5C1T.text = "Deliver me, good Lady, from the trials of the foe, the fire of Gehenna, and the captivity in which I am, and do not let me, who chant hymns to you, be ashamed."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode6C11.ode = he.h.m6_en_US_andronache.heHE.TouViouTinThalassan.ode
+meMA.Ode6C11.mode = he.h.m6_en_US_andronache.heHE.TouViouTinThalassan.mode
 meMA.Ode6C11.greekmelody = he.h.m6_en_US_andronache.heHE.TouViouTinThalassan.greekname
 meMA.Ode6C11.melody = he.h.m6_en_US_andronache.heHE.TouViouTinThalassan.notmetered
 meMA.Ode6C11.incipit = "Dwelling in joy in the…"
@@ -147,8 +147,8 @@ meMA.Kontakion1.text = "You who received the gift of healings, grant strength to
 
 meMA.Oikos1.text = "The account of the wise physicians is above all understanding and wisdom and they grant knowledge to all; for having received the gift of the most High, they give strength. Thus they have given the gift of storytelling to me, to hymn the healers of the world as well-pleasing God-bearers and servants of Christ who grant a fullness of healings, for they deliver all from pains and heal the world by their miracles."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode7C11.ode = he.h.m6_en_US_andronache.heHE.DrosovolonMenTinKaminon.ode
+meMA.Ode7C11.mode = he.h.m6_en_US_andronache.heHE.DrosovolonMenTinKaminon.mode
 meMA.Ode7C11.greekmelody = he.h.m6_en_US_andronache.heHE.DrosovolonMenTinKaminon.greekname
 meMA.Ode7C11.melody = he.h.m6_en_US_andronache.heHE.DrosovolonMenTinKaminon.notmetered
 meMA.Ode7C11.incipit = "You lifted up your minds…"
@@ -178,8 +178,8 @@ meMA.Ode7C1T.melody = he.h.m6_en_US_andronache.heHE.DrosovolonMenTinKaminon.notm
 meMA.Ode7C1T.incipit = "Do not cease to intercede…"
 meMA.Ode7C1T.text = "Do not cease to intercede with our God who loves humanity, all-blameless one, that we may receive complete forgiveness of evils and may receive the good things prepared in heaven for those who love him."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode8C11.ode = he.h.m6_en_US_andronache.heHE.EkFlogosToisOsiois.ode
+meMA.Ode8C11.mode = he.h.m6_en_US_andronache.heHE.EkFlogosToisOsiois.mode
 meMA.Ode8C11.greekmelody = he.h.m6_en_US_andronache.heHE.EkFlogosToisOsiois.greekname
 meMA.Ode8C11.melody = he.h.m6_en_US_andronache.heHE.EkFlogosToisOsiois.notmetered
 meMA.Ode8C11.incipit = "Being warriors against all manner…"
@@ -215,8 +215,8 @@ meMA.Ode8C1Tr.melody = he.h.m6_en_US_andronache.heHE.EkFlogosToisOsiois.notmeter
 meMA.Ode8C1Tr.incipit = "With the holy angels let…"
 meMA.Ode8C1Tr.text = "With the holy angels let us hymn the Father, Son, and Holy Spirit, one godhead in three persons, one kingdom and one power."
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode6
+meMA.Ode9C11.ode = he.h.m6_en_US_andronache.heHE.TheonAnthropois.ode
+meMA.Ode9C11.mode = he.h.m6_en_US_andronache.heHE.TheonAnthropois.mode
 meMA.Ode9C11.greekmelody = he.h.m6_en_US_andronache.heHE.TheonAnthropois.greekname
 meMA.Ode9C11.melody = he.h.m6_en_US_andronache.heHE.TheonAnthropois.notmetered
 meMA.Ode9C11.incipit = "Behold your house, is most…"

@@ -2,8 +2,8 @@ A_Resource_Whose_Name = me.m12.d09_en_US_andronache
 
 meMA.C2.acrostic.title = "Canon for St. Anna."
 
-meMA.Ode1C21.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode1C21.ode = he.h.m1_en_US_andronache.heHE.OdinEpinikion.ode
+meMA.Ode1C21.mode = he.h.m1_en_US_andronache.heHE.OdinEpinikion.mode
 meMA.Ode1C21.greekmelody = he.h.m1_en_US_andronache.heHE.OdinEpinikion.greekname
 meMA.Ode1C21.melody = he.h.m1_en_US_andronache.heHE.OdinEpinikion.notmetered
 meMA.Ode1C21.incipit = "We celebrate today your conception…"
@@ -27,8 +27,8 @@ meMA.Ode1C2T.melody = he.h.m1_en_US_andronache.heHE.OdinEpinikion.notmetered
 meMA.Ode1C2T.incipit = "You, pure virgin, are the…"
 meMA.Ode1C2T.text = "You, pure virgin, are the holy mountain which the prophet foresaw in the spirit, from which a rock is cut which crushed the temples of idols by divine power."
 
-meMA.Ode3C21.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode3C21.ode = he.h.m1_en_US_andronache.heHE.StereothitoIKardiaMou.ode
+meMA.Ode3C21.mode = he.h.m1_en_US_andronache.heHE.StereothitoIKardiaMou.mode
 meMA.Ode3C21.greekmelody = he.h.m1_en_US_andronache.heHE.StereothitoIKardiaMou.greekname
 meMA.Ode3C21.melody = he.h.m1_en_US_andronache.heHE.StereothitoIKardiaMou.notmetered
 meMA.Ode3C21.incipit = "Should you grant me a…"
@@ -52,26 +52,26 @@ meMA.Ode3C2T.melody = he.h.m1_en_US_andronache.heHE.StereothitoIKardiaMou.notmet
 meMA.Ode3C2T.incipit = "Drive away all the fruitlessness…"
 meMA.Ode3C2T.text = "Drive away all the fruitlessness of my barren mind and show my soul a bearer of good fruit through virtues, all-holy Theotokos, the help of the believers."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_andronache.heAU.KateplagiIosif.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_andronache.heAU.KateplagiIosif.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_andronache.heAU.KateplagiIosif.notmetered
 meMA.Ode3Kathisma1.incipit = "O good one you gave…"
 meMA.Ode3Kathisma1.text = "O good one you gave the beginning of blessing to Anna, the offshoot of fruitlessness, who cried in prayer: in your birth you refashion the natures of those in creation, therefore, O my Savior, having been mortified, renew again that nature, as God, so that I may bring fruit to you, crying to my all-seeing Creator: To you is due glory, O God of all and only one who loves humanity."
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3Kathisma2.mode = he.a.m4_en_US_andronache.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma2.melody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.notmetered
 meMA.Ode3Kathisma2.incipit = "O Lord, send to us…"
 meMA.Ode3Kathisma2.text = "O Lord, send to us, who celebrate with faith the consecration of your house, illumination and grace and mercy, and ever guard it unto the ages of ages, granting victory to the faithful kinds by the intercessions of the Theotokos, only one who loves humanity."
 
-meMA.Ode3Kathisma3.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3Kathisma3.mode = he.a.m4_en_US_andronache.heAU.OYpsotheisEnToStavro.mode
 meMA.Ode3Kathisma3.greekmelody = he.a.m4_en_US_andronache.heAU.OYpsotheisEnToStavro.greekname
 meMA.Ode3Kathisma3.melody = he.a.m4_en_US_andronache.heAU.OYpsotheisEnToStavro.notmetered
 meMA.Ode3Kathisma3.incipit = "Holy Joachim and Anna having…"
 meMA.Ode3Kathisma3.text = "Holy Joachim and Anna having brought gifts to the priests and not having been received, being childless, brought an entreaty to the giver of all and, having listened to their prayer, He granted them the true gate of life, whose holy conception let us honor."
 
-meMA.Ode4C21.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode4C21.ode = he.h.m1_en_US_andronache.heHE.EnPnevmatiProvlepon.ode
+meMA.Ode4C21.mode = he.h.m1_en_US_andronache.heHE.EnPnevmatiProvlepon.mode
 meMA.Ode4C21.greekmelody = he.h.m1_en_US_andronache.heHE.EnPnevmatiProvlepon.greekname
 meMA.Ode4C21.melody = he.h.m1_en_US_andronache.heHE.EnPnevmatiProvlepon.notmetered
 meMA.Ode4C21.incipit = "“O divine message! O strange…"
@@ -95,8 +95,8 @@ meMA.Ode4C2T.melody = he.h.m1_en_US_andronache.heHE.EnPnevmatiProvlepon.notmeter
 meMA.Ode4C2T.incipit = "Virgin Theotokos, unstained tent, cleanse…"
 meMA.Ode4C2T.text = "Virgin Theotokos, unstained tent, cleanse me now, who am stained with errors, by the most pure sprinkling of your compassion and grant me a helping hand that I may cry: Glory to you, Pure one, glorified by God."
 
-meMA.Ode5C21.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode5C21.ode = he.h.m1_en_US_andronache.heHE.TinSinEirinin.ode
+meMA.Ode5C21.mode = he.h.m1_en_US_andronache.heHE.TinSinEirinin.mode
 meMA.Ode5C21.greekmelody = he.h.m1_en_US_andronache.heHE.TinSinEirinin.greekname
 meMA.Ode5C21.melody = he.h.m1_en_US_andronache.heHE.TinSinEirinin.notmetered
 meMA.Ode5C21.incipit = "The one who came forth…"
@@ -114,8 +114,8 @@ meMA.Ode5C23.melody = he.h.m1_en_US_andronache.heHE.TinSinEirinin.notmetered
 meMA.Ode5C23.incipit = "With joy Anna cried out…"
 meMA.Ode5C23.text = "With joy Anna cried out to those around her: The young woman whom I conceived prophetic voices from afar foretold as mountain and gate not to be travelled through."
 
-meMA.Ode6C21.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode6C21.ode = he.h.m1_en_US_andronache.heHE.TonProfitinIonan.ode
+meMA.Ode6C21.mode = he.h.m1_en_US_andronache.heHE.TonProfitinIonan.mode
 meMA.Ode6C21.greekmelody = he.h.m1_en_US_andronache.heHE.TonProfitinIonan.greekname
 meMA.Ode6C21.melody = he.h.m1_en_US_andronache.heHE.TonProfitinIonan.notmetered
 meMA.Ode6C21.incipit = "How is she contained in…"
@@ -139,7 +139,7 @@ meMA.Ode6C2T.melody = he.h.m1_en_US_andronache.heHE.TonProfitinIonan.notmetered
 meMA.Ode6C2T.incipit = "O Lady help me, for…"
 meMA.Ode6C2T.text = "O Lady help me, for waves of tempting thoughts and attacks of passions and depth of sins distress my wretched soul"
 
-meMA.Kontakion2.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Kontakion2.mode = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.mode
 meMA.Kontakion2.greekmelody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.greekname
 meMA.Kontakion2.melody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.notmetered
 meMA.Kontakion2.incipit = "The world celebrates today Anna’s…"
@@ -147,8 +147,8 @@ meMA.Kontakion2.text = "The world celebrates today Anna’s conception, which to
 
 meMA.Oikos2.text = "You, who once gave Sarah, in her deepest old age, by your care and promise a son, the great Isaac; You, all-powerful one, who opened the barren womb of Anna, the mother of your prophet Samuel, and now looking upon me, accept my entreaties and fulfill my requests, cried the wise and barren Anna, weeping, and the benefactor heard her. Therefore, with joy, she conceived the Theotokos who bore the Logos beyond understanding."
 
-meMA.Ode7C21.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode7C21.ode = he.h.m1_en_US_andronache.heHE.TousEnKaminoPaidas.ode
+meMA.Ode7C21.mode = he.h.m1_en_US_andronache.heHE.TousEnKaminoPaidas.mode
 meMA.Ode7C21.greekmelody = he.h.m1_en_US_andronache.heHE.TousEnKaminoPaidas.greekname
 meMA.Ode7C21.melody = he.h.m1_en_US_andronache.heHE.TousEnKaminoPaidas.notmetered
 meMA.Ode7C21.incipit = "Anna entreated the Master of…"
@@ -172,8 +172,8 @@ meMA.Ode7C2T.melody = he.h.m1_en_US_andronache.heHE.TousEnKaminoPaidas.notmetere
 meMA.Ode7C2T.incipit = "We glorify you, O Christ…"
 meMA.Ode7C2T.text = "We glorify you, O Christ, as one of the Trinity, for you were incarnate from a Virgin, without change taking up all human things, not giving up those of the nature of the Father, O Jesus, even though you were united to us."
 
-meMA.Ode8C21.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C21.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode8C21.ode = he.h.m1_en_US_andronache.heHE.OnFrittousinAngeloi.ode
+meMA.Ode8C21.mode = he.h.m1_en_US_andronache.heHE.OnFrittousinAngeloi.mode
 meMA.Ode8C21.greekmelody = he.h.m1_en_US_andronache.heHE.OnFrittousinAngeloi.greekname
 meMA.Ode8C21.melody = he.h.m1_en_US_andronache.heHE.OnFrittousinAngeloi.notmetered
 meMA.Ode8C21.incipit = "Behold, I receive in my…"

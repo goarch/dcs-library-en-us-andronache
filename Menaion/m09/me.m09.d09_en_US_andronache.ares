@@ -1,7 +1,7 @@
 A_Resource_Whose_Name = me.m09.d09_en_US_andronache
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C11.incipit = "Godly-minded Anna and all-famous Joachim…"
@@ -25,8 +25,8 @@ meMA.Ode1C14.melody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C14.incipit = "Originators of the salvation of…"
 meMA.Ode1C14.text = "Originators of the salvation of all, the most blessed Joachim and the glorious Anna gave birth to the pure and blameless and all-spotless Theotokos, having received her in return for the honor they showed to God."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.notmetered
 meMA.Ode3C11.incipit = "Barren and in want of…"
@@ -50,27 +50,27 @@ meMA.Ode3C14.melody = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.notmeter
 meMA.Ode3C14.incipit = "Escaping the reproach of barrenness…"
 meMA.Ode3C14.text = "Escaping the reproach of barrenness, Anna gave birth to the Theotokos; who has now utterly destroyed the reproach of Eve in a paradoxical manner. To her we cry out: There is none blameless except you, Lady."
 
-meMA.Ode3H.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_andronache.heHE.SyEiToStereoma.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_andronache.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_andronache.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_andronache.heAU.TonTafonSouSotir.notmetered
 meMA.Ode3Kathisma1.incipit = "Having had your soul armed…"
 meMA.Ode3Kathisma1.text = "Having had your soul armed with courage, godly-minded one, you gave yourself up to various tortures, being aflame with yearning for the Master, truly-happy one. Therefore you put to shame the madness of the tyrants and won the undecaying crown of victory from God."
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_andronache.misc.Mode5
+meMA.Ode3Kathisma2.mode = he.a.m5_en_US_andronache.heAU.TonSynanarchonLogon.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m5_en_US_andronache.heAU.TonSynanarchonLogon.greekname
 meMA.Ode3Kathisma2.melody = he.a.m5_en_US_andronache.heAU.TonSynanarchonLogon.notmetered
 meMA.Ode3Kathisma2.incipit = "Joachim and Anna celebrate for…"
 meMA.Ode3Kathisma2.text = "Joachim and Anna celebrate for they worthily found favor with God and gave birth to a fruit who was the temple which received God, the pure Virgin, the Mother of God, the only blessed one, who ever intercedes that your souls be saved."
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.notmetered
 meMA.Ode4C11.incipit = "Rejoicing, the God-inspired and godly-minded…"
@@ -100,8 +100,8 @@ meMA.Ode4C15.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.notmete
 meMA.Ode4C15.incipit = "Guide my life, O Theotokos…"
 meMA.Ode4C15.text = "Guide my life, O Theotokos divinely arranging it by the commandments of the Logos who was incarnate from you and direct me to the light, O Mary, virgin mother and bride of God."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_andronache.heHE.OFotismos.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_andronache.heHE.OFotismos.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_andronache.heHE.OFotismos.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_andronache.heHE.OFotismos.notmetered
 meMA.Ode5C11.incipit = "Joachim and Anna, the god-inspired…"
@@ -131,8 +131,8 @@ meMA.Ode5C15.melody = he.h.m2_en_US_andronache.heHE.OFotismos.notmetered
 meMA.Ode5C15.incipit = "By your ray, mother of…"
 meMA.Ode5C15.text = "By your ray, mother of God, my mind, darkened through sin, is illuminated; take away, making disappear, O Virgin, the darkness of ignorance and of transgressions, for I do not know another guardian beside you."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "Anna, who had been barren…"
@@ -156,14 +156,14 @@ meMA.Ode6C14.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.notmetere
 meMA.Ode6C14.incipit = "Mystery goes before mystery, for…"
 meMA.Ode6C14.text = "Mystery goes before mystery, for Anna, meaning grace, who was formerly barren, has given birth to the cause of salvation, who was revealed to us by her giving birth in virginity."
 
-meMA.Ode6H.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_andronache.heHE.ChitonaMoiParaschou.ode
+meMA.Ode6H.mode = he.h.m8_en_US_andronache.heHE.ChitonaMoiParaschou.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_andronache.heHE.ChitonaMoiParaschou.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_andronache.heHE.ChitonaMoiParaschou.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_andronache.heHE.ChitonaMoiParaschou.incipit
 meMA.Ode6H.text = he.h.m8_en_US_andronache.heHE.ChitonaMoiParaschou.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Kontakion1.mode = he.a.m2_en_US_andronache.heAU.TaAnoZiton.mode
 meMA.Kontakion1.greekmelody = he.a.m2_en_US_andronache.heAU.TaAnoZiton.greekname
 meMA.Kontakion1.melody = he.a.m2_en_US_andronache.heAU.TaAnoZiton.notmetered
 meMA.Kontakion1.incipit = "Now Anna rejoices, having been…"
@@ -171,8 +171,8 @@ meMA.Kontakion1.text = "Now Anna rejoices, having been loosed from the bonds of 
 
 meMA.Oikos1.text = "The one who was loosed from the bonds of her prior barrenness by prayer calls us to celebrate the miracle together and bring gifts to her who was born, entreating her with fervor, before whom the virgins ran with haste, to dance and shout: Behold, the restoration of all came, behold Adam has been freed, for Anna has sprung forth a fruit, the only mother who did not know man."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.notmetered
 meMA.Ode7C11.incipit = "A holy couple having sprung…"
@@ -196,8 +196,8 @@ meMA.Ode7C14.melody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.notmetere
 meMA.Ode7C14.incipit = "As the greatest of parents…"
 meMA.Ode7C14.text = "As the greatest of parents, you brought forth her who is the mistress of all created things, the spotless Mary, who gave birth to God circumscribed in the flesh, in our full likeness, through his great compassion."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.notmetered
 meMA.Ode8C11.incipit = "The august Joachim and the…"
@@ -227,15 +227,15 @@ meMA.Ode8C15.melody = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.notmeter
 meMA.Ode8C15.incipit = "By the might of God…"
 meMA.Ode8C15.text = "By the might of God the barren one produces fruit from a womb that has been opened, and the all-luminous virginal gate comes forth, through which the Logos came to dwell with those on earth, being incarnate through an unutterable word."
 
-meMA.Ode8H.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_andronache.heHE.TonVasileaTonOuranon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_andronache.heHE.TonVasileaTonOuranon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_andronache.heHE.TonVasileaTonOuranon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_andronache.heHE.TonVasileaTonOuranon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_andronache.heHE.TonVasileaTonOuranon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_andronache.heHE.TonVasileaTonOuranon.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.notmetered
 meMA.Ode9C11.incipit = "Being of one mind and…"
@@ -259,8 +259,8 @@ meMA.Ode9C14.melody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.notmetere
 meMA.Ode9C14.incipit = "Having lived temperately and piously…"
 meMA.Ode9C14.text = "Having lived temperately and piously, blessed ones, you were now made worthy of unutterable delicacy, having attained to the theophany of him who from you appeared to the world; entreat him that our souls be saved."
 
-meMA.Ode9H.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.ode
+meMA.Ode9H.mode = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_andronache.heHE.KyriosTheotokon.incipit

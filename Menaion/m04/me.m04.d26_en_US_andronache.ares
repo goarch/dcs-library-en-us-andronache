@@ -1,7 +1,7 @@
 A_Resource_Whose_Name = me.m04.d26_en_US_andronache
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_andronache.heHE.DefteLaoi.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_andronache.heHE.DefteLaoi.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_andronache.heHE.DefteLaoi.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_andronache.heHE.DefteLaoi.notmetered
 meMA.Ode1C11.incipit = "You stand by the King…"
@@ -25,8 +25,8 @@ meMA.Ode1C1T.melody = he.h.m2_en_US_andronache.heHE.DefteLaoi.notmetered
 meMA.Ode1C1T.incipit = "…"
 meMA.Ode1C1T.text = "Ever-virgin, the refuge of the faithful, the firm help of those who run to you, save us from all necessity and opposing harm."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.notmetered
 meMA.Ode3C11.incipit = "You were numbered…"
@@ -50,7 +50,7 @@ meMA.Ode3C1T.melody = he.h.m2_en_US_andronache.heHE.EnPetraMeTisPisteos.notmeter
 meMA.Ode3C1T.incipit = "…"
 meMA.Ode3C1T.text = "You bore the King without beginning who took a beginning from you, Virgin-mother. Entreat him, as a lover of mankind to save your servants from all affliction and capture by enemies, all-blameless one."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode3
+meMA.Ode3Kathisma1.mode = he.a.m3_en_US_andronache.heAU.TheiasPisteos.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.greekname
 meMA.Ode3Kathisma1.melody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.notmetered
 meMA.Ode3Kathisma1.incipit = "Having escaped…"
@@ -66,8 +66,8 @@ meMA.Ode3KathismaSt.melody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.notmete
 meMA.Ode3KathismaSt.incipit = me.m04.d11_en_US_andronache.meMA.Ode3KathismaSt.incipit
 meMA.Ode3KathismaSt.text = me.m04.d11_en_US_andronache.meMA.Ode3KathismaSt.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.notmetered
 meMA.Ode4C11.incipit = "Having sacrificed yourself …"
@@ -91,8 +91,8 @@ meMA.Ode4C1T.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.notmete
 meMA.Ode4C1T.incipit = "…"
 meMA.Ode4C1T.text = "All-hymned one, the ready help of humanity, calm the wild waves of temptations, saving your servants from the abuse of enemies by your intercessions."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_andronache.heHE.OFotismos.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_andronache.heHE.OFotismos.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_andronache.heHE.OFotismos.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_andronache.heHE.OFotismos.notmetered
 meMA.Ode5C11.incipit = "Being illumined by the rays…"
@@ -116,8 +116,8 @@ meMA.Ode5C1T.melody = he.h.m2_en_US_andronache.heHE.OFotismos.notmetered
 meMA.Ode5C1T.incipit = "…"
 meMA.Ode5C1T.text = "City of God about which glorious things were said, Virgin Theotokos, redeem this, your city, and the entire country from dangers, famine, and barbarians, the only unshamable protection of the faithful."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "You made a journey…"
@@ -141,8 +141,8 @@ meMA.Ode6C1T.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.notmetere
 meMA.Ode6C1T.incipit = "…"
 meMA.Ode6C1T.text = "All-holy Virgin bride of God, who are, after God, the protection of your servants, rescue us from capture by barbarians and from dangers."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_andronache.heHE.EikonosChrysis.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_andronache.heHE.EikonosChrysis.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_andronache.heHE.EikonosChrysis.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_andronache.heHE.EikonosChrysis.notmetered
 meMA.Ode7C11.incipit = "By painting with blood…"
@@ -166,8 +166,8 @@ meMA.Ode7C1T.melody = he.h.m2_en_US_andronache.heHE.EikonosChrysis.notmetered
 meMA.Ode7C1T.incipit = "…"
 meMA.Ode7C1T.text = "The only hope and help of the faithful, O Mother of God, hasten to help those who entreat you, who are sunk in afflictions and are in need and pain, O Virgin, who flee to you for refuge with boldness of soul."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.notmetered
 meMA.Ode8C11.incipit = "…"
@@ -191,8 +191,8 @@ meMA.Ode8C1T.melody = he.h.m2_en_US_andronache.heHE.TonEnKaminoTouPyros.notmeter
 meMA.Ode8C1T.incipit = "…"
 meMA.Ode8C1T.text = "Refuge of Christians, helper joined to those in fearful situations, all-holy Virgin, do not overlook us, shaken by dangers everywhere and by many attacks of evil barbarians."
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_andronache.heHE.TonEkTheouTheonLogon.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_andronache.heHE.TonEkTheouTheonLogon.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_andronache.heHE.TonEkTheouTheonLogon.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_andronache.heHE.TonEkTheouTheonLogon.notmetered
 meMA.Ode9C11.incipit = "All-blessed one…"

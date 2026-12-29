@@ -1,7 +1,7 @@
 A_Resource_Whose_Name = me.m04.d24_en_US_andronache
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_andronache.heHE.ArmatilatinFarao.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_andronache.heHE.ArmatilatinFarao.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_andronache.heHE.ArmatilatinFarao.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_andronache.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C11.incipit = "Surrounded on all sides…"
@@ -25,8 +25,8 @@ meMA.Ode1C1T.melody = he.h.m8_en_US_andronache.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C1T.incipit = "…"
 meMA.Ode1C1T.text = "The ever-memorable Elizabeth, with ardent love yearning for you, the all-blameless one, who gave birth beyond understanding to the inseparable Logos of of the Father, became a vessel of the Holy Spirit, shining with divine virtues."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.notmetered
 meMA.Ode3C11.incipit = "You dwelt in the bright…"
@@ -50,14 +50,14 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_andronache.heHE.OuraniasApsidos.notmetered
 meMA.Ode3C1T.incipit = "…"
 meMA.Ode3C1T.text = "The all-lauded Elizabeth, with faith yearning for you, the only pure temple of virginity, she rejoices, all-blameless one, she rejoices being brought to your Son, piously following after you."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode3
+meMA.Ode3Kathisma1.mode = he.a.m3_en_US_andronache.heAU.TheiasPisteos.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.greekname
 meMA.Ode3Kathisma1.melody = he.a.m3_en_US_andronache.heAU.TheiasPisteos.notmetered
 meMA.Ode3Kathisma1.incipit = "Bearing the toil…"
 meMA.Ode3Kathisma1.text = "Bearing the toil of self-control, you received the gift of dispassion and healings, God-inspired Elizabeth, to heal all manner of disease and drive away the work of demons, admirable one. Entreat Christ God that great mercy be given to us."
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_andronache.heHE.SyMouIschys.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_andronache.heHE.SyMouIschys.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_andronache.heHE.SyMouIschys.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_andronache.heHE.SyMouIschys.notmetered
 meMA.Ode4C11.incipit = "Elizabeth, by your prayers…"
@@ -75,8 +75,8 @@ meMA.Ode4C1T.melody = he.h.m8_en_US_andronache.heHE.SyMouIschys.notmetered
 meMA.Ode4C1T.incipit = "…"
 meMA.Ode4C1T.text = "Only you carry in your womb God incarnate, who gives being to all, whom you desired from your soul, with whom Elizabeth was betrothed in the Spirit, O Virgin Theotokos, wonder for the angels and wound for the demons, all-wondrous one."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_andronache.heHE.InaTiMeAposo.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_andronache.heHE.InaTiMeAposo.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_andronache.heHE.InaTiMeAposo.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_andronache.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C11.incipit = "You dried the rivers…"
@@ -100,8 +100,8 @@ meMA.Ode5C1T.melody = he.h.m8_en_US_andronache.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C1T.incipit = "…"
 meMA.Ode5C1T.text = "You became higher than the powers on high, having born the Logos of the Father, O Virgin, who is co-beginningless and eternal, by whose beacon lights, the God-bearer being illumined, she dispersed the darkness of the passions."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_andronache.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_andronache.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_andronache.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_andronache.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C11.incipit = "Yearning to attract…"
@@ -125,8 +125,8 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_andronache.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C1T.incipit = "…"
 meMA.Ode6C1T.text = "You conceived in the womb the one who is before the ages, O pure one, and bore in the flesh the One bodiless by nature, and nourished with milk the One who is the feeder of all, O unwedded Mother of God."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_andronache.heHE.PaidesEvraion.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_andronache.heHE.PaidesEvraion.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_andronache.heHE.PaidesEvraion.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_andronache.heHE.PaidesEvraion.notmetered
 meMA.Ode7C11.incipit = "Having a god-loving wil…"
@@ -150,8 +150,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_andronache.heHE.PaidesEvraion.notmetered
 meMA.Ode7C1T.incipit = "…"
 meMA.Ode7C1T.text = "See my affliction, O Virgin, which the fullness of my evil has brought on and snatch me out of the fire of Gehenna, as I cry out: All-pure one, blesses if the fruit of your womb."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_andronache.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_andronache.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_andronache.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_andronache.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C11.incipit = "Those who draw near…"
@@ -175,8 +175,8 @@ meMA.Ode8C1T.melody = he.h.m8_en_US_andronache.heHE.EptaplasiosKaminon.notmetere
 meMA.Ode8C1T.incipit = "…"
 meMA.Ode8C1T.text = "Spotless Virgin, you bore, bearing a body, and held in your embraces Jesus the Lord, who holds all things by his almighty will. Therefore we hymn you as Mother of God, crying out in praise: You priests, bless and people exalt Him beyond measure unto all the ages."
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_andronache.heHE.EfrixePasaAkoi.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_andronache.heHE.EfrixePasaAkoi.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_andronache.heHE.EfrixePasaAkoi.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_andronache.heHE.EfrixePasaAkoi.notmetered
 meMA.Ode9C11.incipit = "You yearned to see…"

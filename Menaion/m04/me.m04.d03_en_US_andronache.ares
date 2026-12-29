@@ -4,15 +4,15 @@ meMA.C1.acrostic.title = ""
 meMA.C1.acrostic.notice1 = ""
 meMA.C1.acrostic.text = ""
 
-meMA.Ode1C1H.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode1C1H.ode = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.ode
+meMA.Ode1C1H.mode = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.mode
 meMA.Ode1C1H.greekmelody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C1H.melody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.melody
 meMA.Ode1C1H.incipit = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.incipit
 meMA.Ode1C1H.text = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C11.incipit = "…"
@@ -36,15 +36,15 @@ meMA.Ode1C14.melody = he.h.m2_en_US_andronache.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C14.incipit = "…"
 meMA.Ode1C14.text = "You were made to shine with soundness of mind, blessed one, and through purity you ascended to holy self-control, since you were adorned with the most bright garment of the priesthood, being known as a mediator of divine mysteries, Venerable one."
 
-meMA.Ode3C1H.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode3C1H.ode = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.ode
+meMA.Ode3C1H.mode = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.mode
 meMA.Ode3C1H.greekmelody = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.greekname
 meMA.Ode3C1H.melody = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.melody
 meMA.Ode3C1H.incipit = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.incipit
 meMA.Ode3C1H.text = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.text
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.notmetered
 meMA.Ode3C11.incipit = "…"
@@ -74,7 +74,7 @@ meMA.Ode3C1T.melody = he.h.m2_en_US_andronache.heHE.ExinthisenIErimos.notmetered
 meMA.Ode3C1T.incipit = "…"
 meMA.Ode3C1T.text = "Having boldness as His Mother, O Lady, towards your Son, ask Him to come to the aid of your people and your flock and shatter the insolence of the lawless."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_andronache.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.notmetered
 meMA.Ode3Kathisma1.incipit = "…"
@@ -85,15 +85,15 @@ meMA.Ode3KathismaT.melody = he.a.m4_en_US_andronache.heAU.TachyProkatalave.notme
 meMA.Ode3KathismaT.incipit = "…"
 meMA.Ode3KathismaT.text = "I, the prodigal, having darkened my mind with many transgressions, call upon your true support. Illumine, O Theotokos, the face of my soul, shine the most bright light of repentance upon me and robe me in the weapons of light, all-blameless one."
 
-meMA.Ode4C1H.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode4C1H.ode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C1H.mode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C1H.greekmelody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C1H.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.melody
 meMA.Ode4C1H.incipit = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.incipit
 meMA.Ode4C1H.text = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.notmetered
 meMA.Ode4C11.incipit = "…"
@@ -123,15 +123,15 @@ meMA.Ode4C1T.melody = he.h.m2_en_US_andronache.heHE.ElilythasEkParthenou.notmete
 meMA.Ode4C1T.incipit = "…"
 meMA.Ode4C1T.text = "All we, the faithful, know you, O Lady Theotokos, as a harbor of salvation and a wall unshaken, for, by your intercessions, you free our souls from dangers."
 
-meMA.Ode5C1H.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode5C1H.ode = he.h.m2_en_US_andronache.heHE.MesitisTheou.ode
+meMA.Ode5C1H.mode = he.h.m2_en_US_andronache.heHE.MesitisTheou.mode
 meMA.Ode5C1H.greekmelody = he.h.m2_en_US_andronache.heHE.MesitisTheou.greekname
 meMA.Ode5C1H.melody = he.h.m2_en_US_andronache.heHE.MesitisTheou.melody
 meMA.Ode5C1H.incipit = he.h.m2_en_US_andronache.heHE.MesitisTheou.incipit
 meMA.Ode5C1H.text = he.h.m2_en_US_andronache.heHE.MesitisTheou.text
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_andronache.heHE.MesitisTheou.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_andronache.heHE.MesitisTheou.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_andronache.heHE.MesitisTheou.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_andronache.heHE.MesitisTheou.notmetered
 meMA.Ode5C11.incipit = "…"
@@ -155,15 +155,15 @@ meMA.Ode5C1T.melody = he.h.m2_en_US_andronache.heHE.MesitisTheou.notmetered
 meMA.Ode5C1T.incipit = "…"
 meMA.Ode5C1T.text = "Entreat your Son and Lord, pure Virgin, that a peaceful delivery from opponents be given to those in difficult circumstances who place their hope in you."
 
-meMA.Ode6C1H.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode6C1H.ode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C1H.mode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C1H.greekmelody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C1H.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.melody
 meMA.Ode6C1H.incipit = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.incipit
 meMA.Ode6C1H.text = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "…"
@@ -187,15 +187,15 @@ meMA.Ode6C1T.melody = he.h.m2_en_US_andronache.heHE.EnAvyssoPtaismaton.notmetere
 meMA.Ode6C1T.incipit = "…"
 meMA.Ode6C1T.text = "You conceived without the help of man, O Virgin, and you ever-remain a Virgin, showing the true signs of the divinity of your Son and God."
 
-meMA.Ode7C1H.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode7C1H.ode = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.ode
+meMA.Ode7C1H.mode = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.mode
 meMA.Ode7C1H.greekmelody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.greekname
 meMA.Ode7C1H.melody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.melody
 meMA.Ode7C1H.incipit = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.incipit
 meMA.Ode7C1H.text = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.notmetered
 meMA.Ode7C11.incipit = "…"
@@ -219,15 +219,15 @@ meMA.Ode7C1T.melody = he.h.m2_en_US_andronache.heHE.AntitheonProstagma.notmetere
 meMA.Ode7C1T.incipit = "…"
 meMA.Ode7C1T.text = "We know you as the holy of holies, as the only one who bore the unchanging God, O unstained Virgin, unwedded Mother, for you spring up incorruptibility for all the faithful through your divine birth-giving."
 
-meMA.Ode8C1H.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode8C1H.ode = he.h.m2_en_US_andronache.heHE.KaminosPote.ode
+meMA.Ode8C1H.mode = he.h.m2_en_US_andronache.heHE.KaminosPote.mode
 meMA.Ode8C1H.greekmelody = he.h.m2_en_US_andronache.heHE.KaminosPote.greekname
 meMA.Ode8C1H.melody = he.h.m2_en_US_andronache.heHE.KaminosPote.melody
 meMA.Ode8C1H.incipit = he.h.m2_en_US_andronache.heHE.KaminosPote.incipit
 meMA.Ode8C1H.text = he.h.m2_en_US_andronache.heHE.KaminosPote.text
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_andronache.heHE.KaminosPote.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_andronache.heHE.KaminosPote.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_andronache.heHE.KaminosPote.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_andronache.heHE.KaminosPote.notmetered
 meMA.Ode8C11.incipit = "…"
@@ -257,15 +257,15 @@ meMA.Ode8C1T.melody = he.h.m2_en_US_andronache.heHE.KaminosPote.notmetered
 meMA.Ode8C1T.incipit = "…"
 meMA.Ode8C1T.text = "You conceived without seed the one who is not separated from the Father, who dwelt in your womb as God and man, and you gave birth to him in a manner beyond telling, O spotless birth-giver of God. Therefore we know you as the salvation of all."
 
-meMA.Ode9C1H.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode9C1H.ode = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.ode
+meMA.Ode9C1H.mode = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.mode
 meMA.Ode9C1H.greekmelody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.greekname
 meMA.Ode9C1H.melody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.melody
 meMA.Ode9C1H.incipit = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.incipit
 meMA.Ode9C1H.text = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_andronache.heHE.AnarchouGennitoros.notmetered
 meMA.Ode9C11.incipit = "…"

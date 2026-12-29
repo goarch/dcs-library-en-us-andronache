@@ -1,17 +1,17 @@
 A_Resource_Whose_Name = me.m06.d10_en_US_andronache
 
-meVE.Stichera01.mode = miscellanea_en_US_andronache.misc.Mode1
+meVE.Stichera01.mode = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.mode
 meVE.Stichera01.greekmelody = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.greekname
 meVE.Stichera01.melody = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.name
 meVE.Stichera01.incipit = "Made rich with the never-setting…"
 meVE.Stichera01.text = "Made rich with the never-setting light * of the Trinity you suffered many tortures with steadfastness; for Christ your Lord and God, * divine Alexander, * Antonina at your side, * renowned pair of athletes who have contested greatly and are now * interceding that surpassing peace * and great mercy * be upon our souls bestowed."
 
-meVE.Stichera02.mode = miscellanea_en_US_andronache.misc.Mode1
+meVE.Stichera02.mode = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.mode
 meVE.Stichera02.melody = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.name
 meVE.Stichera02.incipit = "You clearly received a double…"
 meVE.Stichera02.text = "You clearly received a double crown, * Antonina all-august, of purity and contest, since you have conquered the enemy’s * devices for battle * both before your contest and again in time of trial and adversity; so now we ask that you * intercede that peace ineffable * and great mercy * be upon our souls bestowed."
 
-meVE.Stichera03.mode = miscellanea_en_US_andronache.misc.Mode1
+meVE.Stichera03.mode = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.mode
 meVE.Stichera03.melody = he.a.m1_en_US_andronache.heAU.PaneffimoiMartyres.name
 meVE.Stichera03.incipit = "O wise ones, when you…"
 meVE.Stichera03.text = "O wise ones, when you were lifted up * on the wood, then you were burned with torches; soldiers cut off your hands and covered you with pitch; * then they threw you into * a deep pit all filled with fire, where you arrived at your blessed end, all-famous martyrs of the Lord. * And you never disavowed God * O praiseworthy, * admirable athletes of Christ."
@@ -20,8 +20,8 @@ meMA.C1.acrostic.title = "Canon for the Saints."
 meMA.C1.acrostic.notice1 = ""
 meMA.C1.acrostic.text = ""
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode1C11.ode = he.h.m1_en_US_andronache.heHE.SouITropaiouchos.ode
+meMA.Ode1C11.mode = he.h.m1_en_US_andronache.heHE.SouITropaiouchos.mode
 meMA.Ode1C11.greekmelody = he.h.m1_en_US_andronache.heHE.SouITropaiouchos.greekname
 meMA.Ode1C11.melody = he.h.m1_en_US_andronache.heHE.SouITropaiouchos.notmetered
 meMA.Ode1C11.incipit = "Grant light abundantly to me…"
@@ -45,8 +45,8 @@ meMA.Ode1C1T.melody = he.h.m1_en_US_andronache.heHE.SouITropaiouchos.notmetered
 meMA.Ode1C1T.incipit = "He who, as God, created…"
 meMA.Ode1C1T.text = "He who, as God, created the unseen powers by His will had you as the source of our re-fashioning, O Virgin. Entreat Him to save the world, all-pure one."
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode3C11.ode = he.h.m1_en_US_andronache.heHE.OMonosEidos.ode
+meMA.Ode3C11.mode = he.h.m1_en_US_andronache.heHE.OMonosEidos.mode
 meMA.Ode3C11.greekmelody = he.h.m1_en_US_andronache.heHE.OMonosEidos.greekname
 meMA.Ode3C11.melody = he.h.m1_en_US_andronache.heHE.OMonosEidos.notmetered
 meMA.Ode3C11.incipit = "Beautiful virgin Antonina, yearning to…"
@@ -70,21 +70,21 @@ meMA.Ode3C1T.melody = he.h.m1_en_US_andronache.heHE.OMonosEidos.notmetered
 meMA.Ode3C1T.incipit = "Having conceived God, you were…"
 meMA.Ode3C1T.text = "Having conceived God, you were seen as a virgin after birth and the choirs of virgins entreat your divine countenance, spotless one. With them request forgiveness and mercy for us and complete release from all misfortunes."
 
-meMA.Ode3H.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode3H.ode = he.h.m1_en_US_andronache.heHE.OMonosEidos.ode
+meMA.Ode3H.mode = he.h.m1_en_US_andronache.heHE.OMonosEidos.mode
 meMA.Ode3H.greekmelody = he.h.m1_en_US_andronache.heHE.OMonosEidos.greekname
 meMA.Ode3H.melody = he.h.m1_en_US_andronache.heHE.OMonosEidos.melody
 meMA.Ode3H.incipit = he.h.m1_en_US_andronache.heHE.OMonosEidos.incipit
 meMA.Ode3H.text = he.h.m1_en_US_andronache.heHE.OMonosEidos.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_andronache.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_andronache.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_andronache.heAU.TonTafonSouSotir.notmetered
 meMA.Ode3Kathisma1.incipit = "The wondrous pair of august…"
 meMA.Ode3Kathisma1.text = "The wondrous pair of august prize-winners, who firmly endured the fire of torments, now stands in glory, interceding with the Trinity that grace, mercy, and forgiveness of sins be given to those who celebrate their glorious memory in spirit."
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode4C11.ode = he.h.m1_en_US_andronache.heHE.OrosSeTiChariti.ode
+meMA.Ode4C11.mode = he.h.m1_en_US_andronache.heHE.OrosSeTiChariti.mode
 meMA.Ode4C11.greekmelody = he.h.m1_en_US_andronache.heHE.OrosSeTiChariti.greekname
 meMA.Ode4C11.melody = he.h.m1_en_US_andronache.heHE.OrosSeTiChariti.notmetered
 meMA.Ode4C11.incipit = "Your contest and struggles are…"
@@ -108,8 +108,8 @@ meMA.Ode4C1T.melody = he.h.m1_en_US_andronache.heHE.OrosSeTiChariti.notmetered
 meMA.Ode4C1T.incipit = "All-hymned one, having you as…"
 meMA.Ode4C1T.text = "All-hymned one, having you as power and support, Antonina endures the grievous and oppressive things and throws off the tyrant and treads over him with beautiful feet, by the grace of the Logos who shone forth from your womb."
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode5C11.ode = he.h.m1_en_US_andronache.heHE.OFotisasTiEllampsei.ode
+meMA.Ode5C11.mode = he.h.m1_en_US_andronache.heHE.OFotisasTiEllampsei.mode
 meMA.Ode5C11.greekmelody = he.h.m1_en_US_andronache.heHE.OFotisasTiEllampsei.greekname
 meMA.Ode5C11.melody = he.h.m1_en_US_andronache.heHE.OFotisasTiEllampsei.notmetered
 meMA.Ode5C11.incipit = "Being stretched on wood and…"
@@ -127,8 +127,8 @@ meMA.Ode5C1T.melody = he.h.m1_en_US_andronache.heHE.OFotisasTiEllampsei.notmeter
 meMA.Ode5C1T.incipit = "Throw down the demons who…"
 meMA.Ode5C1T.text = "Throw down the demons who ever war against me and make ineffective their counsel, all-pure one, keeping me unwounded from their expectation, Maiden, so that I may ever bless you."
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode6C11.ode = he.h.m1_en_US_andronache.heHE.EkyklosenImas.ode
+meMA.Ode6C11.mode = he.h.m1_en_US_andronache.heHE.EkyklosenImas.mode
 meMA.Ode6C11.greekmelody = he.h.m1_en_US_andronache.heHE.EkyklosenImas.greekname
 meMA.Ode6C11.melody = he.h.m1_en_US_andronache.heHE.EkyklosenImas.notmetered
 meMA.Ode6C11.incipit = "Completing your course with valiant…"
@@ -152,21 +152,21 @@ meMA.Ode6C1T.melody = he.h.m1_en_US_andronache.heHE.EkyklosenImas.notmetered
 meMA.Ode6C1T.incipit = "I have murdered the soul…"
 meMA.Ode6C1T.text = "I have murdered the soul through my transgressions. O Mother of God, watch over me and give me life, you who gave birth to Christ, the life, whom the famous great martyrs confessed as the God of all."
 
-meMA.Ode6H.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode6H.ode = he.h.m1_en_US_andronache.heHE.EkyklosenImas.ode
+meMA.Ode6H.mode = he.h.m1_en_US_andronache.heHE.EkyklosenImas.mode
 meMA.Ode6H.greekmelody = he.h.m1_en_US_andronache.heHE.EkyklosenImas.greekname
 meMA.Ode6H.melody = he.h.m1_en_US_andronache.heHE.EkyklosenImas.melody
 meMA.Ode6H.incipit = he.h.m1_en_US_andronache.heHE.EkyklosenImas.incipit
 meMA.Ode6H.text = he.h.m1_en_US_andronache.heHE.EkyklosenImas.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Kontakion1.mode = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.mode
 meMA.Kontakion1.greekmelody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.greekname
 meMA.Kontakion1.melody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.notmetered
 meMA.Kontakion1.incipit = "The praiseworthy memory of the…"
 meMA.Kontakion1.text = "The praiseworthy memory of the martyrs has shone forth. Let us, the faithful, celebrate and hymn it with faith, crying out with knowledge: You, O Christ, are the strength of the martyrs."
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode7C11.ode = he.h.m1_en_US_andronache.heHE.SeNoitin.ode
+meMA.Ode7C11.mode = he.h.m1_en_US_andronache.heHE.SeNoitin.mode
 meMA.Ode7C11.greekmelody = he.h.m1_en_US_andronache.heHE.SeNoitin.greekname
 meMA.Ode7C11.melody = he.h.m1_en_US_andronache.heHE.SeNoitin.notmetered
 meMA.Ode7C11.incipit = "Having had their hands severed…"
@@ -190,8 +190,8 @@ meMA.Ode7C1T.melody = he.h.m1_en_US_andronache.heHE.SeNoitin.notmetered
 meMA.Ode7C1T.incipit = "As the Chaldean furnace did…"
 meMA.Ode7C1T.text = "As the Chaldean furnace did not burn the three youths, so, pure one, the fire of the divinity kept your womb unburned., I, however, cry to you: Burn the bitter substance of my passions, pure one, so that I may glorify you."
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode8C11.ode = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.ode
+meMA.Ode8C11.mode = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.mode
 meMA.Ode8C11.greekmelody = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.greekname
 meMA.Ode8C11.melody = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.notmetered
 meMA.Ode8C11.incipit = "The all-wise pair proclaims before…"
@@ -215,15 +215,15 @@ meMA.Ode8C1T.melody = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.notmetered
 meMA.Ode8C1T.incipit = "You gave birth to God…"
 meMA.Ode8C1T.text = "You gave birth to God in our likeness without the help of man, O Virgin. Ever entreat Him, most pure one, to save those who cry: All the works of the Lord bless, hymn, and exalt the Lord beyond measure unto all the ages."
 
-meMA.Ode8H.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode8H.ode = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.ode
+meMA.Ode8H.mode = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.mode
 meMA.Ode8H.greekmelody = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.greekname
 meMA.Ode8H.melody = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.melody
 meMA.Ode8H.incipit = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.incipit
 meMA.Ode8H.text = he.h.m1_en_US_andronache.heHE.EnKaminoPaides.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode9C11.ode = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.ode
+meMA.Ode9C11.mode = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.mode
 meMA.Ode9C11.greekmelody = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.greekname
 meMA.Ode9C11.melody = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.notmetered
 meMA.Ode9C11.incipit = "In order to receive an…"
@@ -247,8 +247,8 @@ meMA.Ode9C1T.melody = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.notmetered
 meMA.Ode9C1T.incipit = "Send light to me, who…"
 meMA.Ode9C1T.text = "Send light to me, who am lying in the darkness of indifference, all pure one, dispersing the clouds that blind my thought and ever work a deep peace in my soul, all-blameless one, that I may glorify you."
 
-meMA.Ode9H.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_andronache.misc.Mode1
+meMA.Ode9H.ode = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.ode
+meMA.Ode9H.mode = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.mode
 meMA.Ode9H.greekmelody = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.greekname
 meMA.Ode9H.melody = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.melody
 meMA.Ode9H.incipit = he.h.m1_en_US_andronache.heHE.TyponTisAgnis.incipit

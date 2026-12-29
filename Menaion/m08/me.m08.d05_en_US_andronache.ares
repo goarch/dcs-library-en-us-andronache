@@ -2,15 +2,15 @@ A_Resource_Whose_Name = me.m08.d05_en_US_andronache
 
 meMA.C1.acrostic.title = "Canon of the Forefeast."
 
-meMA.Ode1C1H.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode1C1H.ode = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.ode
+meMA.Ode1C1H.mode = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.mode
 meMA.Ode1C1H.greekmelody = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.greekname
 meMA.Ode1C1H.melody = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.melody
 meMA.Ode1C1H.incipit = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.incipit
 meMA.Ode1C1H.text = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_andronache.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode1C11.ode = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.ode
+meMA.Ode1C11.mode = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.mode
 meMA.Ode1C11.greekmelody = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.greekname
 meMA.Ode1C11.melody = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C11.incipit = "O heaven, shine the light…"
@@ -28,15 +28,15 @@ meMA.Ode1C13.melody = he.h.m4_en_US_andronache.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C13.incipit = "Christ comes forward clearly to…"
 meMA.Ode1C13.text = "Christ comes forward clearly to be revealed to Moses and to show indescribable glory face to face on mount Tabor, to the immediate company. Let us on earth celebrate the fore-feast today."
 
-meMA.Ode3C1H.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3C1H.ode = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.ode
+meMA.Ode3C1H.mode = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.mode
 meMA.Ode3C1H.greekmelody = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.greekname
 meMA.Ode3C1H.melody = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.melody
 meMA.Ode3C1H.incipit = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.incipit
 meMA.Ode3C1H.text = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.text
 
-meMA.Ode3C11.ode = miscellanea_en_US_andronache.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3C11.ode = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.ode
+meMA.Ode3C11.mode = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.mode
 meMA.Ode3C11.greekmelody = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.greekname
 meMA.Ode3C11.melody = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.notmetered
 meMA.Ode3C11.incipit = "Being the master of all…"
@@ -54,27 +54,27 @@ meMA.Ode3C13.melody = he.h.m4_en_US_andronache.heHE.TousSousYmnologous.notmetere
 meMA.Ode3C13.incipit = "Christ came to fulfill the…"
 meMA.Ode3C13.text = "Christ came to fulfill the words of eternal life, showing to his friend the things which he was well-pleased to know: the resplendent glory of the Father."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_andronache.misc.Mode5
+meMA.Ode3Kathisma1.mode = he.a.m5_en_US_andronache.heAU.TonSynanarchonLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m5_en_US_andronache.heAU.TonSynanarchonLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m5_en_US_andronache.heAU.TonSynanarchonLogon.notmetered
 meMA.Ode3Kathisma1.incipit = "You confessed the Master of…"
 meMA.Ode3Kathisma1.text = "You confessed the Master of all as God and Lord before/against the lawless, not sparing the flesh, struggling mightily, soldier of Christ, co-dweller with the armies of heaven and inheritor of the true glory; therefore entreat that we be saved."
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode3Kathisma2.mode = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.greekname
 meMA.Ode3Kathisma2.melody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.notmetered
 meMA.Ode3Kathisma2.incipit = "The sun of glory appeared…"
 meMA.Ode3Kathisma2.text = "The sun of glory appeared to those in darkness and shone like lightning the light of divinity, having gone up on Tabor; let us honor his light-bearing advent."
 
-meMA.Ode4C1H.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode4C1H.ode = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.ode
+meMA.Ode4C1H.mode = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.mode
 meMA.Ode4C1H.greekmelody = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.greekname
 meMA.Ode4C1H.melody = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.melody
 meMA.Ode4C1H.incipit = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.incipit
 meMA.Ode4C1H.text = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_andronache.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode4C11.ode = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.ode
+meMA.Ode4C11.mode = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.mode
 meMA.Ode4C11.greekmelody = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.greekname
 meMA.Ode4C11.melody = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.notmetered
 meMA.Ode4C11.incipit = "The heavenly choir rejoices with…"
@@ -92,15 +92,15 @@ meMA.Ode4C13.melody = he.h.m4_en_US_andronache.heHE.OKathimenosEnDoxi.notmetered
 meMA.Ode4C13.incipit = "Joshua, son of Nun, earlier…"
 meMA.Ode4C13.text = "Joshua, son of Nun, earlier stopped the sun, typifying the day of the divine passion; for you, Savior, before your precious Cross, hid the light of the sun with the ray of your face, O Lord."
 
-meMA.Ode5C1H.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode5C1H.ode = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.ode
+meMA.Ode5C1H.mode = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.mode
 meMA.Ode5C1H.greekmelody = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.greekname
 meMA.Ode5C1H.melody = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.melody
 meMA.Ode5C1H.incipit = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.incipit
 meMA.Ode5C1H.text = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.text
 
-meMA.Ode5C11.ode = miscellanea_en_US_andronache.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode5C11.ode = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.ode
+meMA.Ode5C11.mode = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.mode
 meMA.Ode5C11.greekmelody = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.greekname
 meMA.Ode5C11.melody = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C11.incipit = "Let us faithfully follow the…"
@@ -118,15 +118,15 @@ meMA.Ode5C13.melody = he.h.m4_en_US_andronache.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C13.incipit = "Christ shows the mystery to…"
 meMA.Ode5C13.text = "Christ shows the mystery to the disciples on Tabor, His face shining more than the rays of the sun and being manifestly made white like snow in the covering of His garments, He who wears light as a garment, as the psalms say."
 
-meMA.Ode6C1H.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode6C1H.ode = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.ode
+meMA.Ode6C1H.mode = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.mode
 meMA.Ode6C1H.greekmelody = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.greekname
 meMA.Ode6C1H.melody = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.melody
 meMA.Ode6C1H.incipit = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.incipit
 meMA.Ode6C1H.text = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode6C11.ode = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.ode
+meMA.Ode6C11.mode = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.mode
 meMA.Ode6C11.greekmelody = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.greekname
 meMA.Ode6C11.melody = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.notmetered
 meMA.Ode6C11.incipit = "Christ goes up on the…"
@@ -144,20 +144,20 @@ meMA.Ode6C13.melody = he.h.m4_en_US_andronache.heHE.TinTheianTaftin.notmetered
 meMA.Ode6C13.incipit = "Christ now begins to show…"
 meMA.Ode6C13.text = "Christ now begins to show the lamp in a dry/rough place with the light of divine lightning; let us go towards its brightness, as I rejoice in the light of His face."
 
-meMA.Ode6H.ode = miscellanea_en_US_andronache.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.ode
+meMA.Ode6H.mode = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.incipit
 meMA.Ode6H.text = he.h.m8_en_US_andronache.heHE.TinDeisinEkcheo.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Kontakion1.mode = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.mode
 meMA.Kontakion1.greekmelody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.greekname
 meMA.Kontakion1.melody = he.a.m4_en_US_andronache.heAU.EpefanisSimeron.name
 meMA.Kontakion1.incipit = "Today, in the divine Transfiguration…"
 meMA.Kontakion1.text = "Today, in the divine Transfiguration, all mortal nature shines forth in a divine manner, crying out in gladness: Christ is transfigured, saving everyone."
 
-meMA.Kontakion2.mode = miscellanea_en_US_andronache.misc.Mode8
+meMA.Kontakion2.mode = he.a.m8_en_US_andronache.heAU.OsAparchas.mode
 meMA.Kontakion2.greekmelody = he.a.m8_en_US_andronache.heAU.OsAparchas.greekname
 meMA.Kontakion2.melody = he.a.m8_en_US_andronache.heAU.OsAparchas.name
 meMA.Kontakion2.incipit = "As a witness of piety…"
@@ -165,15 +165,15 @@ meMA.Kontakion2.text = "As a witness of piety and true god-mindedness, the churc
 
 meMA.Oikos2.text = "The choir of the faithful rejoices together honoring the memory of Evsignios. Kings, patriarchs and leaders, strangers, servants, poor ones, and natives run to the miracles of the martyr; the coffin pours forth the grace of miracles and the people faithfully draw off and hymn God clearly shouting: by his intercessions protect your servants, most-merciful one."
 
-meMA.Ode7C1H.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode7C1H.ode = he.h.m4_en_US_andronache.heHE.OukElatrefsan.ode
+meMA.Ode7C1H.mode = he.h.m4_en_US_andronache.heHE.OukElatrefsan.mode
 meMA.Ode7C1H.greekmelody = he.h.m4_en_US_andronache.heHE.OukElatrefsan.greekname
 meMA.Ode7C1H.melody = he.h.m4_en_US_andronache.heHE.OukElatrefsan.melody
 meMA.Ode7C1H.incipit = he.h.m4_en_US_andronache.heHE.OukElatrefsan.incipit
 meMA.Ode7C1H.text = he.h.m4_en_US_andronache.heHE.OukElatrefsan.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_andronache.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode7C11.ode = he.h.m4_en_US_andronache.heHE.OukElatrefsan.ode
+meMA.Ode7C11.mode = he.h.m4_en_US_andronache.heHE.OukElatrefsan.mode
 meMA.Ode7C11.greekmelody = he.h.m4_en_US_andronache.heHE.OukElatrefsan.greekname
 meMA.Ode7C11.melody = he.h.m4_en_US_andronache.heHE.OukElatrefsan.notmetered
 meMA.Ode7C11.incipit = "Let us follow Christ who…"
@@ -191,15 +191,15 @@ meMA.Ode7C13.melody = he.h.m4_en_US_andronache.heHE.OukElatrefsan.notmetered
 meMA.Ode7C13.incipit = "Let us go up together…"
 meMA.Ode7C13.text = "Let us go up together with Christ on the holy mountain, bringing up with him those he had chosen: the sons of Zebedee and Peter the select, witnesses of his glory, crying out: you are blessed, O God."
 
-meMA.Ode8C1H.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode8C1H.ode = he.h.m4_en_US_andronache.heHE.PaidasEvageis.ode
+meMA.Ode8C1H.mode = he.h.m4_en_US_andronache.heHE.PaidasEvageis.mode
 meMA.Ode8C1H.greekmelody = he.h.m4_en_US_andronache.heHE.PaidasEvageis.greekname
 meMA.Ode8C1H.melody = he.h.m4_en_US_andronache.heHE.PaidasEvageis.melody
 meMA.Ode8C1H.incipit = he.h.m4_en_US_andronache.heHE.PaidasEvageis.incipit
 meMA.Ode8C1H.text = he.h.m4_en_US_andronache.heHE.PaidasEvageis.text
 
-meMA.Ode8C11.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode8C11.ode = he.h.m4_en_US_andronache.heHE.PaidasEvageis.ode
+meMA.Ode8C11.mode = he.h.m4_en_US_andronache.heHE.PaidasEvageis.mode
 meMA.Ode8C11.greekmelody = he.h.m4_en_US_andronache.heHE.PaidasEvageis.greekname
 meMA.Ode8C11.melody = he.h.m4_en_US_andronache.heHE.PaidasEvageis.notmetered
 meMA.Ode8C11.incipit = "Who will not marvel, Logos…"
@@ -217,22 +217,22 @@ meMA.Ode8C13.melody = he.h.m4_en_US_andronache.heHE.PaidasEvageis.notmetered
 meMA.Ode8C13.incipit = "Giver of light and being…"
 meMA.Ode8C13.text = "Giver of light and being unapproachable and everlasting light, you who are without beginning, who covers yourself with light as with a garment, you shine light into the world, having come in the flesh and you shine upon the mountain, showing the character of the paternal glory."
 
-meMA.Ode8H.ode = miscellanea_en_US_andronache.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode8H.ode = he.h.m4_en_US_andronache.heHE.TonVasileaChriston.ode
+meMA.Ode8H.mode = he.h.m4_en_US_andronache.heHE.TonVasileaChriston.mode
 meMA.Ode8H.greekmelody = he.h.m4_en_US_andronache.heHE.TonVasileaChriston.greekname
 meMA.Ode8H.melody = he.h.m4_en_US_andronache.heHE.TonVasileaChriston.melody
 meMA.Ode8H.incipit = he.h.m4_en_US_andronache.heHE.TonVasileaChriston.incipit
 meMA.Ode8H.text = he.h.m4_en_US_andronache.heHE.TonVasileaChriston.text
 
-meMA.Ode9C1H.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode9C1H.ode = he.h.m4_en_US_andronache.heHE.ApasGigenis.ode
+meMA.Ode9C1H.mode = he.h.m4_en_US_andronache.heHE.ApasGigenis.mode
 meMA.Ode9C1H.greekmelody = he.h.m4_en_US_andronache.heHE.ApasGigenis.greekname
 meMA.Ode9C1H.melody = he.h.m4_en_US_andronache.heHE.ApasGigenis.melody
 meMA.Ode9C1H.incipit = he.h.m4_en_US_andronache.heHE.ApasGigenis.incipit
 meMA.Ode9C1H.text = he.h.m4_en_US_andronache.heHE.ApasGigenis.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode9C11.ode = he.h.m4_en_US_andronache.heHE.ApasGigenis.ode
+meMA.Ode9C11.mode = he.h.m4_en_US_andronache.heHE.ApasGigenis.mode
 meMA.Ode9C11.greekmelody = he.h.m4_en_US_andronache.heHE.ApasGigenis.greekname
 meMA.Ode9C11.melody = he.h.m4_en_US_andronache.heHE.ApasGigenis.notmetered
 meMA.Ode9C11.incipit = "Heaven rejoices perceiving the unsetting…"
@@ -250,8 +250,8 @@ meMA.Ode9C13.melody = he.h.m4_en_US_andronache.heHE.ApasGigenis.notmetered
 meMA.Ode9C13.incipit = "O Word of God, wisdom…"
 meMA.Ode9C13.text = "O Word of God, wisdom and power and engraving of the Father, O God intelligible to the faithful and man known to all, make us worthy to keep the bright feast of your transfiguration, shining in the light of good works."
 
-meMA.Ode9H.ode = miscellanea_en_US_andronache.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_andronache.misc.Mode4
+meMA.Ode9H.ode = he.h.m4_en_US_andronache.heHE.SeTinApeirogamon.ode
+meMA.Ode9H.mode = he.h.m4_en_US_andronache.heHE.SeTinApeirogamon.mode
 meMA.Ode9H.greekmelody = he.h.m4_en_US_andronache.heHE.SeTinApeirogamon.greekname
 meMA.Ode9H.melody = he.h.m4_en_US_andronache.heHE.SeTinApeirogamon.melody
 meMA.Ode9H.incipit = he.h.m4_en_US_andronache.heHE.SeTinApeirogamon.incipit
